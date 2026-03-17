@@ -1,0 +1,11 @@
+#include<iostream>
+using namespace;
+main()
+{
+int lenght,width;
+cout<<"enter lenght of rectangle:";
+cin>>lenght;
+
+cout<< "enter width of rectangle:";
+cin>>width;
+}
